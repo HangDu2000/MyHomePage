@@ -1,6 +1,6 @@
 /* Layout adapted from Sen Li's academic-homepage-template (MIT license).
    See TEMPLATE-LICENSE.txt. */
-:root{--accent:#4b7794;--link:#4b7794;--link-hover:#355d77;--beige:#e9e0d2;--text:#292d36;--muted:#686e7c;--nav-height:76px;--paper:#fff;--shade:#f2f3f5}
+:root{--accent:#3e6682;--link:#3e6682;--link-hover:#2e5068;--beige:#e9e0d2;--text:#292d36;--muted:#686e7c;--nav-height:76px;--paper:#fff;--shade:#f2f3f5}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-height) + 24px)}
 body{margin:0;color:var(--text);background:var(--paper);font-family:"STIX Two Text","Times New Roman",Times,serif;font-size:18px;line-height:1.9;-webkit-font-smoothing:antialiased}
@@ -26,11 +26,12 @@ h2{font-size:34px}
 p{margin:0 0 20px}
 .about{padding-top:49px;padding-bottom:62px}
 .about .container{position:relative;display:flow-root}
-.portrait{float:right;width:180px;height:225px;object-fit:cover;object-position:center 36%;margin:-112px 0 24px 48px;position:relative;border:0;box-shadow:0 7px 25px #18202a2b;border-radius:2px}
+.portrait{float:right;width:180px;height:225px;object-fit:cover;object-position:center 36%;margin:-140px 0 24px 48px;position:relative;border:0;box-shadow:0 7px 25px #18202a2b;border-radius:2px}
 .name-separator{font-family:Mulish,sans-serif;color:#b5b8c2;font-weight:400;font-size:.72em;margin:0 .17em}
 .affiliation{color:var(--muted);font-size:15px;margin-bottom:29px}
 .about-text{font-size:18px}
 .contact{margin-bottom:16px}
+.keep-together{white-space:nowrap}
 .profile-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 26px;font-size:15px;font-weight:600}
 .profile-links a{border-bottom:1px solid #cfdfeb;padding-bottom:2px}
 .profile-links a:hover{text-decoration:none;border-color:var(--link)}
@@ -51,7 +52,7 @@ p{margin:0 0 20px}
 .skip-link:focus{top:10px}
 @media(min-width:1500px){.hero{height:240px}}
 @media(max-width:1100px){.container{width:90%;padding:0 22px}.nav-links{gap:20px}}
-@media(max-width:800px){:root{--nav-height:66px}body{font-size:17px}.container{width:100%;padding:0 26px}.nav-inner{flex-wrap:wrap;gap:0}.brand{font-size:19px}.js .menu-toggle:not([hidden]){display:block}.nav-links{width:100%;gap:0;justify-content:space-between;border-top:1px solid #eee}.nav-links a{padding:14px 0;font-size:11px}.js .nav-links{display:none;flex-direction:column;align-items:stretch;padding:8px 0 16px}.js .nav-links.is-open{display:flex}.js .nav-links a{font-size:12px;padding:10px 2px}.hero{height:150px;background-position:center 65%}.section{padding:44px 0 49px}h1{font-size:32px}h2{font-size:28px;margin-bottom:24px}.about{padding-top:40px}.portrait{width:126px;height:158px;margin:-91px 0 22px 25px;border-width:0}.affiliation{font-size:13px;max-width:calc(100% - 145px);line-height:1.8;margin-bottom:28px}.about-text{font-size:17px;clear:both}.content-list{padding-left:18px}.content-list li{padding-left:4px;margin-bottom:24px}.talks-list{font-size:16px}.profile-links{gap:12px 20px;font-size:14px}.cv-date{width:100%;font-size:11px}.site-footer{padding:30px 0}}
+@media(max-width:800px){:root{--nav-height:66px}body{font-size:17px}.container{width:100%;padding:0 26px}.nav-inner{flex-wrap:wrap;gap:0}.brand{font-size:19px}.js .menu-toggle:not([hidden]){display:block}.nav-links{width:100%;gap:0;justify-content:space-between;border-top:1px solid #eee}.nav-links a{padding:14px 0;font-size:11px}.js .nav-links{display:none;flex-direction:column;align-items:stretch;padding:8px 0 16px}.js .nav-links.is-open{display:flex}.js .nav-links a{font-size:12px;padding:10px 2px}.hero{height:150px;background-position:center 65%}.section{padding:44px 0 49px}h1{font-size:32px}h2{font-size:28px;margin-bottom:24px}.about{padding-top:40px}.portrait{width:126px;height:158px;margin:-103px 0 22px 25px;border-width:0}.affiliation{font-size:13px;max-width:calc(100% - 145px);line-height:1.8;margin-bottom:28px}.about-text{font-size:17px;clear:both}.content-list{padding-left:18px}.content-list li{padding-left:4px;margin-bottom:24px}.talks-list{font-size:16px}.profile-links{gap:12px 20px;font-size:14px}.cv-date{width:100%;font-size:11px}.site-footer{padding:30px 0}}
 @media(max-width:380px){.container{padding:0 20px}.portrait{width:104px;height:130px;margin-left:16px}h1{font-size:28px}.affiliation{max-width:calc(100% - 119px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.site-nav,.hero,.site-footer,.skip-link{display:none}.container{width:100%;max-width:none;padding:0}.section{padding:16px 0;background:#fff!important}.portrait{float:right;margin:0 0 20px 25px;width:110px;height:138px}body,.about-text,.talks-list{font-size:11pt;line-height:1.5}h1,h2{font-size:20pt}.content-list li{margin-bottom:12px;break-inside:avoid}}
